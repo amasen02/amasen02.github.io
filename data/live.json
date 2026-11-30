@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T14:17:56+00:00",
+  "generated_at": "2026-11-30T16:58:33+00:00",
   "repo_count": 34,
-  "total_stars": 484,
+  "total_stars": 488,
   "external_repo_count": 43,
   "pr_total": 74,
   "pr_merged": 20,
-  "pr_open": 17,
-  "pr_closed_unmerged": 37,
+  "pr_open": 16,
+  "pr_closed_unmerged": 38,
   "stars": {
     "a11y-scope": 4,
     "amasen02": 2,
@@ -21,8 +21,8 @@
     "diagif": 2,
     "dupehunter": 22,
     "dupesweep": 49,
-    "fastdl": 106,
-    "freshcart-backend": 265,
+    "fastdl": 109,
+    "freshcart-backend": 266,
     "freshcart-web": 3,
     "gaincheck": 0,
     "gh-merge-doctor": 0,
@@ -50,7 +50,7 @@
       "language": "Python",
       "stars": 2,
       "url": "https://github.com/amasen02/amasen02",
-      "pushed_at": "2026-11-29T06:16:29Z"
+      "pushed_at": "2026-11-30T06:56:51Z"
     },
     {
       "name": "AutoDrivingCarSimulation",
@@ -82,7 +82,7 @@
       "language": "TypeScript",
       "stars": 2,
       "url": "https://github.com/amasen02/credcheck",
-      "pushed_at": "2026-11-23T00:37:35Z"
+      "pushed_at": "2026-11-30T00:37:41Z"
     },
     {
       "name": "data-detective",
