@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T10:52:22+00:00",
+  "generated_at": "2026-12-21T13:02:44+00:00",
   "repo_count": 34,
-  "total_stars": 536,
+  "total_stars": 539,
   "external_repo_count": 43,
   "pr_total": 74,
   "pr_merged": 20,
-  "pr_open": 15,
-  "pr_closed_unmerged": 39,
+  "pr_open": 14,
+  "pr_closed_unmerged": 40,
   "stars": {
     "a11y-scope": 5,
     "amasen02": 2,
@@ -21,8 +21,8 @@
     "diagif": 2,
     "dupehunter": 21,
     "dupesweep": 45,
-    "fastdl": 136,
-    "freshcart-backend": 291,
+    "fastdl": 138,
+    "freshcart-backend": 292,
     "freshcart-web": 3,
     "gaincheck": 0,
     "gh-merge-doctor": 0,
@@ -50,7 +50,7 @@
       "language": "Python",
       "stars": 2,
       "url": "https://github.com/amasen02/amasen02",
-      "pushed_at": "2026-12-20T04:05:55Z"
+      "pushed_at": "2026-12-21T04:38:28Z"
     },
     {
       "name": "AutoDrivingCarSimulation",
